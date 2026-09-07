@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DIKWP HigherEd Horizon OS Case Schema",
+  "type": "object",
+  "required": ["case_id", "institution", "courses", "faculty_roles"],
+  "properties": {
+    "case_id": {"type":"string"},
+    "institution": {"type":"object"},
+    "courses": {"type":"array", "items":{"type":"object"}},
+    "faculty_roles": {"type":"array", "items":{"type":"object"}},
+    "strategic_goals": {"type":"array", "items":{"type":"string"}},
+    "constraints": {"type":"array", "items":{"type":"string"}},
+    "evidence_notes": {"type":"array", "items":{"type":"string"}}
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "case_id": "highered-horizon-demo-001",
+  "metrics": {
+    "knowledge_commoditization_risk": 0.527,
+    "education_equity_opportunity": 0.56,
+    "assessment_redesign_need": 0.58,
+    "human_studio_potential": 0.526,
+    "faculty_transition_readiness": 0.539,
+    "mentorship_advantage": 0.62,
+    "institution_governance_maturity": 0.42,
+    "credential_trust_pressure": 0.75,
+    "public_mission_equity_anchor": 0.687,
+    "semantic_closure_score": 0.519
+  },
+  "role_transitions": [
+    {
+      "role_id": "R1",
+      "name": "Lecture-focused associate professor",
+      "route": "protect_time_and_retrain_before_role_loss",
+      "role_displacement_pressure": 0.663,
+      "human_mentorship_advantage": 0.504,
+      "transition_readiness": 0.4020000000000001,
+      "governance_stewardship_potential": 0.49119999999999997
+    },
+    {
+      "role_id": "R2",
+      "name": "Teaching innovation lecturer",
+      "route": "assessment_and_trust_steward_path",
+      "role_displacement_pressure": 0.34500000000000003,
+      "human_mentorship_advantage": 0.6723999999999999,
+      "transition_readiness": 0.5942,
+      "governance_stewardship_potential": 0.7216
+    },
+    {
+      "role_id": "R3",
+      "name": "Research-intensive professor",
+      "route": "assessment_and_trust_steward_path",
+      "role_displacement_pressure": 0.4740000000000001,
+      "human_mentorship_advantage": 0.6824,
+      "transition_readiness": 0.62,
+      "governance_stewardship_potential": 0.6212
+    }
+  ],
+  "course_redesigns": [
+    {
+      "course_id": "C101",
+      "title": "Introduction to Public Policy",
+      "domain": "social science",
+      "route": "redesign_assessment_first",
+      "knowledge_commoditization_risk": 0.7952,
+      "education_equity_opportunity": 0.31060000000000004,
+      "assessment_redesign_need": 0.8079999999999999,
+      "human_studio_potential": 0.2234
+    },
+    {
+      "course_id": "C202",
+      "title": "Data and Society Studio",
+      "domain": "interdisciplinary",
+      "route": "launch_equity_learning_commons",
+      "knowledge_commoditization_risk": 0.37539999999999996,
+      "education_equity_opportunity": 0.6924,
+      "assessment_redesign_need": 0.431,
+      "human_studio_potential": 0.7030000000000001
+    },
+    {
+      "course_id": "C303",
+      "title": "Writing and Argumentation",
+      "domain": "general education",
+      "route": "redesign_assessment_first",
+      "knowledge_commoditization_risk": 0.6828000000000001,
+      "education_equity_opportunity": 0.47659999999999997,
+      "assessment_redesign_need": 0.762,
+      "human_studio_potential": 0.3772
+    },
+    {
+      "course_id": "C404",
+      "title": "Senior Capstone: Local AI and Public Service",
+      "domain": "capstone",
+      "route": "launch_equity_learning_commons",
+      "knowledge_commoditization_risk": 0.25320000000000004,
+      "education_equity_opportunity": 0.7599,
+      "assessment_redesign_need": 0.31800000000000006,
+      "human_studio_potential": 0.8002
+    }
+  ],
+  "action_tickets": [
+    {
+      "item_id": "T-C-C101",
+      "item_type": "course",
+      "title": "Course redesign: Introduction to Public Policy",
+      "route": "redesign_assessment_first",
+      "priority": 0.808,
+      "rationale": "Introduction to Public Policy faces high assessment integrity pressure; redesign around process evidence, oral defense, local problem portfolios, and transparent AI use.",
+      "evidence_refs": [
+        "course_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need student workload data",
+        "Need instructor consultation",
+        "Need assessment samples"
+      ],
+      "kill_conditions": [
+        "Course redesign used for punitive faculty ranking",
+        "AI use hides student thinking process",
+        "Assessment becomes easier to game"
+      ],
+      "recovery_actions": [
+        "Run small pilot section",
+        "Collect student work evidence",
+        "Add oral defense or process log",
+        "Revise AI disclosure policy"
+      ]
+    },
+    {
+      "item_id": "T-C-C202",
+      "item_type": "course",
+      "title": "Course redesign: Data and Society Studio",
+      "route": "launch_equity_learning_commons",
+      "priority": 0.703,
+      "rationale": "Data and Society Studio has strong equity opportunity; turn AI access into supervised learning commons, peer support, and community problem projects.",
+      "evidence_refs": [
+        "course_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need student workload data",
+        "Need instructor consultation",
+        "Need assessment samples"
+      ],
+      "kill_conditions": [
+        "Course redesign used for punitive faculty ranking",
+        "AI use hides student thinking process",
+        "Assessment becomes easier to game"
+      ],
+      "recovery_actions": [
+        "Run small pilot section",
+        "Collect student work evidence",
+        "Add oral defense or process log",
+        "Revise AI disclosure policy"
+      ]
+    },
+    {
+      "item_id": "T-C-C303",
+      "item_type": "course",
+      "title": "Course redesign: Writing and Argumentation",
+      "route": "redesign_assessment_first",
+      "priority": 0.762,
+      "rationale": "Writing and Argumentation faces high assessment integrity pressure; redesign around process evidence, oral defense, local problem portfolios, and transparent AI use.",
+      "evidence_refs": [
+        "course_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need student workload data",
+        "Need instructor consultation",
+        "Need assessment samples"
+      ],
+      "kill_conditions": [
+        "Course redesign used for punitive faculty ranking",
+        "AI use hides student thinking process",
+        "Assessment becomes easier to game"
+      ],
+      "recovery_actions": [
+        "Run small pilot section",
+        "Collect student work evidence",
+        "Add oral defense or process log",
+        "Revise AI disclosure policy"
+      ]
+    },
+    {
+      "item_id": "T-C-C404",
+      "item_type": "course",
+      "title": "Course redesign: Senior Capstone: Local AI and Public Service",
+      "route": "launch_equity_learning_commons",
+      "priority": 0.8,
+      "rationale": "Senior Capstone: Local AI and Public Service has strong equity opportunity; turn AI access into supervised learning commons, peer support, and community problem projects.",
+      "evidence_refs": [
+        "course_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need student workload data",
+        "Need instructor consultation",
+        "Need assessment samples"
+      ],
+      "kill_conditions": [
+        "Course redesign used for punitive faculty ranking",
+        "AI use hides student thinking process",
+        "Assessment becomes easier to game"
+      ],
+      "recovery_actions": [
+        "Run small pilot section",
+        "Collect student work evidence",
+        "Add oral defense or process log",
+        "Revise AI disclosure policy"
+      ]
+    },
+    {
+      "item_id": "T-R-R1",
+      "item_type": "faculty_role",
+      "title": "Role transition: Lecture-focused associate professor",
+      "route": "protect_time_and_retrain_before_role_loss",
+      "priority": 0.663,
+      "rationale": "Lecture-focused associate professor faces high displacement pressure and needs protected time, role redesign and peer learning before AI substitution narratives harden.",
+      "evidence_refs": [
+        "faculty_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need workload map",
+        "Need promotion criteria",
+        "Need faculty self-consent for coaching"
+      ],
+      "kill_conditions": [
+        "Transition plan used as layoff justification",
+        "No protected time for retraining",
+        "AI literacy treated as surveillance metric"
+      ],
+      "recovery_actions": [
+        "Create opt-in development plan",
+        "Allocate workload relief",
+        "Pair with mentor cohort",
+        "Measure portfolio not tool usage"
+      ]
+    },
+    {
+      "item_id": "T-R-R2",
+      "item_type": "faculty_role",
+      "title": "Role transition: Teaching innovation lecturer",
+      "route": "assessment_and_trust_steward_path",
+      "priority": 0.722,
+      "rationale": "Teaching innovation lecturer has capacity to lead assessment integrity, AI disclosure norms and credential trust redesign.",
+      "evidence_refs": [
+        "faculty_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need workload map",
+        "Need promotion criteria",
+        "Need faculty self-consent for coaching"
+      ],
+      "kill_conditions": [
+        "Transition plan used as layoff justification",
+        "No protected time for retraining",
+        "AI literacy treated as surveillance metric"
+      ],
+      "recovery_actions": [
+        "Create opt-in development plan",
+        "Allocate workload relief",
+        "Pair with mentor cohort",
+        "Measure portfolio not tool usage"
+      ]
+    },
+    {
+      "item_id": "T-R-R3",
+      "item_type": "faculty_role",
+      "title": "Role transition: Research-intensive professor",
+      "route": "assessment_and_trust_steward_path",
+      "priority": 0.682,
+      "rationale": "Research-intensive professor has capacity to lead assessment integrity, AI disclosure norms and credential trust redesign.",
+      "evidence_refs": [
+        "faculty_profile",
+        "institution_context"
+      ],
+      "residuals": [
+        "Need workload map",
+        "Need promotion criteria",
+        "Need faculty self-consent for coaching"
+      ],
+      "kill_conditions": [
+        "Transition plan used as layoff justification",
+        "No protected time for retraining",
+        "AI literacy treated as surveillance metric"
+      ],
+      "recovery_actions": [
+        "Create opt-in development plan",
+        "Allocate workload relief",
+        "Pair with mentor cohort",
+        "Measure portfolio not tool usage"
+      ]
+    }
+  ],
+  "dikwp_ledger": {
+    "D": {
+      "institution": {
+        "institution_name": "Coastal Public University AI Transition Pilot",
+        "region": "Asia-Pacific / Global South comparable public university",
+        "institution_type": "public university",
+        "student_equity_priority": 0.78,
+        "ai_access_equity": 0.46,
+        "public_mission_strength": 0.82,
+        "employer_connection_strength": 0.55,
+        "research_capacity": 0.62,
+        "governance_maturity": 0.42,
+        "budget_pressure": 0.68,
+        "credential_pressure": 0.74,
+        "academic_integrity_pressure": 0.76
+      },
+      "course_count": 4,
+      "faculty_role_count": 3,
+      "strategic_goals": [
+        "help faculty remain valuable after knowledge access becomes cheap",
+        "protect students from false mastery and AI-enabled inequality",
+        "convert lecture-heavy programs into portfolio studios and public problem labs",
+        "build a non-punitive faculty transition pathway"
+      ],
+      "constraints": [
+        "no automatic grading or student ranking",
+        "no faculty surveillance",
+        "limited budget",
+        "student access inequality",
+        "discipline differences"
+      ],
+      "evidence_notes": [
+        "Students increasingly use general-purpose AI tools outside institutional control.",
+        "Faculty workloads are already high; transition requires protected time.",
+        "Employers ask for evidence-rich portfolios and human judgment, not only transcripts."
+      ]
+    },
+    "I": {
+      "course_routes": {
+        "C101": "redesign_assessment_first",
+        "C202": "launch_equity_learning_commons",
+        "C303": "redesign_assessment_first",
+        "C404": "launch_equity_learning_commons"
+      },
+      "role_routes": {
+        "R1": "protect_time_and_retrain_before_role_loss",
+        "R2": "assessment_and_trust_steward_path",
+        "R3": "assessment_and_trust_steward_path"
+      },
+      "signals": {
+        "knowledge_commoditization_risk": 0.527,
+        "education_equity_opportunity": 0.56,
+        "assessment_redesign_need": 0.58,
+        "human_studio_potential": 0.526,
+        "faculty_transition_readiness": 0.539,
+        "mentorship_advantage": 0.62,
+        "institution_governance_maturity": 0.42,
+        "credential_trust_pressure": 0.75,
+        "public_mission_equity_anchor": 0.687,
+        "semantic_closure_score": 0.519
+      }
+    },
+    "K": {
+      "models": [
+        "knowledge commoditization",
+        "AI literacy",
+        "portfolio assessment",
+        "learning commons",
+        "mentorship advantage",
+        "credential trust renewal"
+      ],
+      "assumption": "Knowledge access equality does not automatically create learning equality; human guidance and evidence-rich practice remain scarce."
+    },
+    "W": {
+      "values": [
+        "academic freedom",
+        "student equity",
+        "human agency",
+        "privacy",
+        "accessibility",
+        "credential integrity",
+        "faculty dignity"
+      ],
+      "anti_values": [
+        "surveillance",
+        "punitive AI rankings",
+        "credential inflation",
+        "outsourced cognition",
+        "AI-enabled cheating"
+      ]
+    },
+    "P": {
+      "goal": "Help higher education workers transform from knowledge-transmission dependency to equitable capability-building, mentorship, assessment trust and community problem-solving roles.",
+      "constraints": [
+        "No automatic high-impact decisions",
+        "No punitive scoring",
+        "Human academic review required",
+        "Appeal and accommodation paths required"
+      ],
+      "time_window": "12-week pilot plus annual governance cycle",
+      "feedback": "Compare redesigned course evidence, student artifacts, faculty workload, equity access and credential trust metrics before scaling."
+    },
+    "R": {
+      "semantic_closure_score": 0.519,
+      "reliability": "Supported for planning prototype; requires local institutional data and human review before adoption.",
+      "residuals": [
+        "Local labor market",
+        "Student demographics",
+        "Discipline norms",
+        "Collective bargaining or faculty governance requirements",
+        "Accessibility requirements"
+      ],
+      "kill_conditions": [
+        "Used for layoffs or surveillance",
+        "No student appeal process",
+        "AI becomes hidden substitute for teaching",
+        "Assessment redesign reduces learning evidence"
+      ]
+    }
+  },
+  "recommendations": [
+    "Prioritize assessment redesign: require process logs, oral defense, local evidence, artifact portfolios and AI disclosure rather than simple take-home essays.",
+    "Build an AI Learning Commons that gives equitable access to tools, trained mentors, assistive technology and bilingual support.",
+    "Create protected faculty development time; do not demand AI transformation without workload relief, training and peer cohorts.",
+    "Move from seat-time credentials to evidence-rich micro-portfolios, capstones, public artifacts and employer/community validated projects.",
+    "Create a DIKWP HigherEd Trust Board to review high-impact AI uses, data privacy, accessibility, appeals and academic integrity."
+  ],
+  "boundaries": [
+    "Do not use this system for automatic admissions, grading, hiring, firing, promotion, tenure, salary, discipline, scholarship denial, or student risk scoring.",
+    "Use as a formative planning and governance tool; require human academic review for all high-impact decisions.",
+    "AI equality of access does not equal equality of learning; preserve cognitive effort, mentorship, portfolio evidence, and public mission.",
+    "Protect faculty from tool-usage surveillance; evaluate redesigned learning evidence, not raw AI adoption metrics.",
+    "Keep an appeal path, privacy boundary, and disability/accommodation review for all student-facing pilots."
+  ]
+}

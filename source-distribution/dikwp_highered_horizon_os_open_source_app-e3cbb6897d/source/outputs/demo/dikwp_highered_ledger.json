@@ -1,0 +1,120 @@
+{
+  "D": {
+    "institution": {
+      "institution_name": "Coastal Public University AI Transition Pilot",
+      "region": "Asia-Pacific / Global South comparable public university",
+      "institution_type": "public university",
+      "student_equity_priority": 0.78,
+      "ai_access_equity": 0.46,
+      "public_mission_strength": 0.82,
+      "employer_connection_strength": 0.55,
+      "research_capacity": 0.62,
+      "governance_maturity": 0.42,
+      "budget_pressure": 0.68,
+      "credential_pressure": 0.74,
+      "academic_integrity_pressure": 0.76
+    },
+    "course_count": 4,
+    "faculty_role_count": 3,
+    "strategic_goals": [
+      "help faculty remain valuable after knowledge access becomes cheap",
+      "protect students from false mastery and AI-enabled inequality",
+      "convert lecture-heavy programs into portfolio studios and public problem labs",
+      "build a non-punitive faculty transition pathway"
+    ],
+    "constraints": [
+      "no automatic grading or student ranking",
+      "no faculty surveillance",
+      "limited budget",
+      "student access inequality",
+      "discipline differences"
+    ],
+    "evidence_notes": [
+      "Students increasingly use general-purpose AI tools outside institutional control.",
+      "Faculty workloads are already high; transition requires protected time.",
+      "Employers ask for evidence-rich portfolios and human judgment, not only transcripts."
+    ]
+  },
+  "I": {
+    "course_routes": {
+      "C101": "redesign_assessment_first",
+      "C202": "launch_equity_learning_commons",
+      "C303": "redesign_assessment_first",
+      "C404": "launch_equity_learning_commons"
+    },
+    "role_routes": {
+      "R1": "protect_time_and_retrain_before_role_loss",
+      "R2": "assessment_and_trust_steward_path",
+      "R3": "assessment_and_trust_steward_path"
+    },
+    "signals": {
+      "knowledge_commoditization_risk": 0.527,
+      "education_equity_opportunity": 0.56,
+      "assessment_redesign_need": 0.58,
+      "human_studio_potential": 0.526,
+      "faculty_transition_readiness": 0.539,
+      "mentorship_advantage": 0.62,
+      "institution_governance_maturity": 0.42,
+      "credential_trust_pressure": 0.75,
+      "public_mission_equity_anchor": 0.687,
+      "semantic_closure_score": 0.519
+    }
+  },
+  "K": {
+    "models": [
+      "knowledge commoditization",
+      "AI literacy",
+      "portfolio assessment",
+      "learning commons",
+      "mentorship advantage",
+      "credential trust renewal"
+    ],
+    "assumption": "Knowledge access equality does not automatically create learning equality; human guidance and evidence-rich practice remain scarce."
+  },
+  "W": {
+    "values": [
+      "academic freedom",
+      "student equity",
+      "human agency",
+      "privacy",
+      "accessibility",
+      "credential integrity",
+      "faculty dignity"
+    ],
+    "anti_values": [
+      "surveillance",
+      "punitive AI rankings",
+      "credential inflation",
+      "outsourced cognition",
+      "AI-enabled cheating"
+    ]
+  },
+  "P": {
+    "goal": "Help higher education workers transform from knowledge-transmission dependency to equitable capability-building, mentorship, assessment trust and community problem-solving roles.",
+    "constraints": [
+      "No automatic high-impact decisions",
+      "No punitive scoring",
+      "Human academic review required",
+      "Appeal and accommodation paths required"
+    ],
+    "time_window": "12-week pilot plus annual governance cycle",
+    "feedback": "Compare redesigned course evidence, student artifacts, faculty workload, equity access and credential trust metrics before scaling."
+  },
+  "R": {
+    "semantic_closure_score": 0.519,
+    "reliability": "Supported for planning prototype; requires local institutional data and human review before adoption.",
+    "residuals": [
+      "Local labor market",
+      "Student demographics",
+      "Discipline norms",
+      "Collective bargaining or faculty governance requirements",
+      "Accessibility requirements"
+    ],
+    "kill_conditions": [
+      "Used for layoffs or surveillance",
+      "No student appeal process",
+      "AI becomes hidden substitute for teaching",
+      "Assessment redesign reduces learning evidence"
+    ]
+  }
+}

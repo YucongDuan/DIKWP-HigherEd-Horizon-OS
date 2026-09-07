@@ -1,0 +1,12 @@
+{
+  "pytest_report": "...                                                                      [100%]\n3 passed in 0.07s\n",
+  "demo_report_exists": true,
+  "static_audit": {
+    "pass": true,
+    "finding_count": 0,
+    "findings": [],
+    "policy": "No network imports, subprocess, dynamic execution, credential capture, punitive educational automation, or hidden telemetry in offline core."
+  },
+  "standalone_html": true,
+  "english_ascii_filenames_only": true
+}

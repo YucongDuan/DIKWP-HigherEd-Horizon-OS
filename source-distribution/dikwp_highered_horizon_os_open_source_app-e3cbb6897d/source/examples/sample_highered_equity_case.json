@@ -1,0 +1,136 @@
+{
+  "case_id": "highered-horizon-demo-001",
+  "institution": {
+    "institution_name": "Coastal Public University AI Transition Pilot",
+    "region": "Asia-Pacific / Global South comparable public university",
+    "institution_type": "public university",
+    "student_equity_priority": 0.78,
+    "ai_access_equity": 0.46,
+    "public_mission_strength": 0.82,
+    "employer_connection_strength": 0.55,
+    "research_capacity": 0.62,
+    "governance_maturity": 0.42,
+    "budget_pressure": 0.68,
+    "credential_pressure": 0.74,
+    "academic_integrity_pressure": 0.76
+  },
+  "strategic_goals": [
+    "help faculty remain valuable after knowledge access becomes cheap",
+    "protect students from false mastery and AI-enabled inequality",
+    "convert lecture-heavy programs into portfolio studios and public problem labs",
+    "build a non-punitive faculty transition pathway"
+  ],
+  "constraints": [
+    "no automatic grading or student ranking",
+    "no faculty surveillance",
+    "limited budget",
+    "student access inequality",
+    "discipline differences"
+  ],
+  "evidence_notes": [
+    "Students increasingly use general-purpose AI tools outside institutional control.",
+    "Faculty workloads are already high; transition requires protected time.",
+    "Employers ask for evidence-rich portfolios and human judgment, not only transcripts."
+  ],
+  "courses": [
+    {
+      "course_id": "C101",
+      "title": "Introduction to Public Policy",
+      "domain": "social science",
+      "knowledge_transmission_share": 0.78,
+      "project_based_share": 0.18,
+      "ai_allowed_level": 2,
+      "assessment_integrity_pressure": 0.82,
+      "community_problem_connection": 0.22,
+      "evidence_practice_depth": 0.28,
+      "mentorship_intensity": 0.25,
+      "accessibility_support": 0.5
+    },
+    {
+      "course_id": "C202",
+      "title": "Data and Society Studio",
+      "domain": "interdisciplinary",
+      "knowledge_transmission_share": 0.35,
+      "project_based_share": 0.72,
+      "ai_allowed_level": 4,
+      "assessment_integrity_pressure": 0.54,
+      "community_problem_connection": 0.76,
+      "evidence_practice_depth": 0.68,
+      "mentorship_intensity": 0.63,
+      "accessibility_support": 0.62
+    },
+    {
+      "course_id": "C303",
+      "title": "Writing and Argumentation",
+      "domain": "general education",
+      "knowledge_transmission_share": 0.62,
+      "project_based_share": 0.32,
+      "ai_allowed_level": 3,
+      "assessment_integrity_pressure": 0.88,
+      "community_problem_connection": 0.36,
+      "evidence_practice_depth": 0.46,
+      "mentorship_intensity": 0.42,
+      "accessibility_support": 0.7
+    },
+    {
+      "course_id": "C404",
+      "title": "Senior Capstone: Local AI and Public Service",
+      "domain": "capstone",
+      "knowledge_transmission_share": 0.22,
+      "project_based_share": 0.84,
+      "ai_allowed_level": 4,
+      "assessment_integrity_pressure": 0.44,
+      "community_problem_connection": 0.86,
+      "evidence_practice_depth": 0.75,
+      "mentorship_intensity": 0.71,
+      "accessibility_support": 0.62
+    }
+  ],
+  "faculty_roles": [
+    {
+      "role_id": "R1",
+      "name": "Lecture-focused associate professor",
+      "current_work": ["large lectures", "essay grading", "introductory advising"],
+      "strengths": ["domain expertise", "student trust"],
+      "constraints": ["high workload", "low AI confidence"],
+      "ai_literacy": 0.36,
+      "domain_expertise_depth": 0.78,
+      "mentorship_capacity": 0.52,
+      "research_translation_capacity": 0.36,
+      "community_network_strength": 0.34,
+      "assessment_design_capacity": 0.38,
+      "time_pressure": 0.78,
+      "incentive_alignment": 0.38
+    },
+    {
+      "role_id": "R2",
+      "name": "Teaching innovation lecturer",
+      "current_work": ["project courses", "student advising", "AI literacy workshops"],
+      "strengths": ["pedagogy", "portfolio assessment", "student support"],
+      "constraints": ["limited institutional status"],
+      "ai_literacy": 0.72,
+      "domain_expertise_depth": 0.62,
+      "mentorship_capacity": 0.77,
+      "research_translation_capacity": 0.58,
+      "community_network_strength": 0.62,
+      "assessment_design_capacity": 0.76,
+      "time_pressure": 0.55,
+      "incentive_alignment": 0.48
+    },
+    {
+      "role_id": "R3",
+      "name": "Research-intensive professor",
+      "current_work": ["graduate supervision", "grant writing", "research publication"],
+      "strengths": ["research credibility", "external networks"],
+      "constraints": ["little time for undergraduate redesign"],
+      "ai_literacy": 0.58,
+      "domain_expertise_depth": 0.88,
+      "mentorship_capacity": 0.66,
+      "research_translation_capacity": 0.82,
+      "community_network_strength": 0.5,
+      "assessment_design_capacity": 0.46,
+      "time_pressure": 0.72,
+      "incentive_alignment": 0.56
+    }
+  ]
+}

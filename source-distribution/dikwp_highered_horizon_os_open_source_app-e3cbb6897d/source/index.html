@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DIKWP HigherEd Horizon OS</title>
+<style>
+:root{--bg:#0f172a;--panel:#111827;--muted:#94a3b8;--text:#e5e7eb;--line:#334155;--accent:#38bdf8;--gold:#fbbf24;--green:#34d399;--red:#fb7185;--purple:#a78bfa}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(135deg,#07111f,#0f172a 45%,#111827);color:var(--text)}
+header{padding:28px 36px;border-bottom:1px solid var(--line);background:rgba(15,23,42,.85);position:sticky;top:0;z-index:10;backdrop-filter:blur(10px)}
+h1{margin:0;font-size:28px} .sub{color:var(--muted);margin-top:8px;max-width:1100px;line-height:1.6}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px} button{background:#1f2937;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer}button.active{background:var(--accent);color:#06111f;border-color:var(--accent);font-weight:700}
+main{padding:24px 36px 60px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:rgba(17,24,39,.95);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 20px 40px rgba(0,0,0,.25)}.col-3{grid-column:span 3}.col-4{grid-column:span 4}.col-6{grid-column:span 6}.col-8{grid-column:span 8}.col-12{grid-column:span 12}
+.metric{font-size:30px;font-weight:800}.label{color:var(--muted);font-size:13px;margin-top:4px}.bar{height:10px;background:#0b1220;border-radius:999px;overflow:hidden;margin-top:12px}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--green));width:50%}
+h2{margin:0 0 14px;font-size:20px}.small{font-size:13px;color:var(--muted);line-height:1.55}.pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#0b1220;border:1px solid var(--line);font-size:12px;color:#cbd5e1;margin:2px}
+table{width:100%;border-collapse:collapse;font-size:13px} th,td{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top} th{color:#cbd5e1;background:#0b1220}.route{font-weight:700;color:var(--gold)}
+textarea{width:100%;height:120px;background:#0b1220;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px} input[type=range]{width:100%}.row{display:flex;gap:12px;align-items:center}.hidden{display:none}.danger{color:var(--red)}.ok{color:var(--green)}.warn{color:var(--gold)}
+pre{background:#0b1220;border:1px solid var(--line);border-radius:12px;padding:12px;overflow:auto;color:#d1d5db;white-space:pre-wrap}
+@media(max-width:900px){.col-3,.col-4,.col-6,.col-8{grid-column:span 12}header,main{padding-left:18px;padding-right:18px}}
+</style>
+</head>
+<body>
+<header>
+<h1>DIKWP HigherEd Horizon OS</h1>
+<div class="sub">面向 AI 时代知识平权与教育平权之后，高等教育工作者的机会识别、课程重构、评价改革、教师转型与教育公地建设工作台。离线运行，不需要 API Key。</div>
+<nav>
+<button data-tab="dashboard" class="active">Dashboard</button>
+<button data-tab="courses">Courses</button>
+<button data-tab="faculty">Faculty</button>
+<button data-tab="ledger">DIKWP Ledger</button>
+<button data-tab="commons">Learning Commons</button>
+<button data-tab="guard">AI Use Guard</button>
+<button data-tab="export">Export</button>
+</nav>
+</header>
+<main>
+<section id="dashboard" class="tab"><div class="grid" id="dashGrid"></div></section>
+<section id="courses" class="tab hidden"><div class="grid"><div class="card col-12"><h2>Course Redesign Matrix</h2><div id="coursesTable"></div></div></div></section>
+<section id="faculty" class="tab hidden"><div class="grid"><div class="card col-12"><h2>Faculty Role Transition Matrix</h2><div id="facultyTable"></div></div></div></section>
+<section id="ledger" class="tab hidden"><div class="grid"><div class="card col-12"><h2>DIKWP Higher Education Ledger</h2><pre id="ledgerPre"></pre></div></div></section>
+<section id="commons" class="tab hidden"><div class="grid"><div class="card col-6"><h2>AI Learning Commons Plan</h2><p class="small">知识平权不是简单给每个学生一个 AI 账号。真正的教育平权需要设备、连接、导师、无障碍、本地语言、过程性评价和作品集证明。</p><ul><li>AI literacy bootcamp</li><li>Evidence and citation clinic</li><li>Portfolio studio hours</li><li>Accessibility and multilingual support</li><li>Academic integrity dialogue</li><li>Career translation studio</li></ul></div><div class="card col-6"><h2>12-Week Pilot</h2><ol><li>Week 1-2: baseline mapping and policy boundary.</li><li>Week 3-4: assessment redesign sprint.</li><li>Week 5-6: faculty peer cohort.</li><li>Week 7-8: learning commons pilot.</li><li>Week 9-10: portfolio artifact review.</li><li>Week 11-12: governance review and scaling decision.</li></ol></div></div></section>
+<section id="guard" class="tab hidden"><div class="grid"><div class="card col-6"><h2>AI Use Guard</h2><p class="small">输入一个教育场景请求，检查是否可作为形成性支持，还是需要人工学术复核，或必须阻断。</p><textarea id="guardInput">Use AI to redesign assessment with process logs and oral defense.</textarea><br/><br/><button onclick="runGuard()">Check Request</button></div><div class="card col-6"><h2>Guard Result</h2><pre id="guardResult"></pre></div></div></section>
+<section id="export" class="tab hidden"><div class="grid"><div class="card col-6"><h2>Export Summary</h2><button onclick="downloadJSON()">Download JSON</button> <button onclick="copySummary()">Copy Markdown Summary</button><pre id="exportPre"></pre></div><div class="card col-6"><h2>Action Boundary</h2><ul><li>No automatic admissions, grading, hiring, firing, promotion or salary decisions.</li><li>No punitive student or faculty ranking.</li><li>No hidden surveillance.</li><li>Use for formative planning and human review.</li></ul></div></div></section>
+</main>
+<script>
+const data = {
+ case_id:'highered-horizon-demo-001',
+ institution:{name:'Coastal Public University AI Transition Pilot', student_equity_priority:.78, ai_access_equity:.46, public_mission_strength:.82, governance_maturity:.42, credential_pressure:.74, academic_integrity_pressure:.76},
+ courses:[
+  {id:'C101',title:'Introduction to Public Policy',k:.78,p:.18,a:.82,c:.22,e:.28,m:.25,x:.5},
+  {id:'C202',title:'Data and Society Studio',k:.35,p:.72,a:.54,c:.76,e:.68,m:.63,x:.62},
+  {id:'C303',title:'Writing and Argumentation',k:.62,p:.32,a:.88,c:.36,e:.46,m:.42,x:.7},
+  {id:'C404',title:'Senior Capstone: Local AI and Public Service',k:.22,p:.84,a:.44,c:.86,e:.75,m:.71,x:.62}
+ ],
+ faculty:[
+  {id:'R1',name:'Lecture-focused associate professor',ai:.36,d:.78,m:.52,r:.36,c:.34,a:.38,t:.78,i:.38},
+  {id:'R2',name:'Teaching innovation lecturer',ai:.72,d:.62,m:.77,r:.58,c:.62,a:.76,t:.55,i:.48},
+  {id:'R3',name:'Research-intensive professor',ai:.58,d:.88,m:.66,r:.82,c:.5,a:.46,t:.72,i:.56}
+ ]
+};
+function clamp(x){return Math.max(0,Math.min(1,x))}
+function cmetrics(c){let kcr=clamp(.62*c.k+.18*(1-c.p)+.2*c.a);let eeo=clamp(.32*c.x+.28*c.c+.23*c.p+.17*c.e);let arn=clamp(.5*c.a+.3*c.k+.2*(1-c.p));let hsp=clamp(.35*c.p+.25*c.c+.22*c.m+.18*c.e);return {kcr,eeo,arn,hsp}}
+function rmetrics(r){let rdp=clamp(.4*(1-r.ai)+.25*(1-r.a)+.2*r.t+.15*(1-r.r));let hma=clamp(.28*r.m+.24*r.d+.2*r.c+.16*r.r+.12*r.a);let tr=clamp(.18*r.ai+.18*r.d+.18*r.m+.18*r.r+.14*r.c+.14*r.i-.08*r.t);let gsp=clamp(.34*r.a+.24*r.ai+.22*r.d+.2*r.m);return {rdp,hma,tr,gsp}}
+function avg(arr,key){return arr.reduce((s,x)=>s+x[key],0)/arr.length}
+function routeCourse(m){if(m.arn>.72)return 'redesign_assessment_first'; if(m.kcr>.68&&m.hsp<.45)return 'convert_lecture_to_studio_or_lab'; if(m.eeo>.62)return 'launch_equity_learning_commons'; return 'upgrade_with_ai_literacy_and_portfolio'}
+function routeRole(m){if(m.tr>.68)return 'faculty_as_ai_augmented_mentor_steward'; if(m.rdp>.65&&m.tr<.45)return 'protect_time_and_retrain_before_role_loss'; if(m.gsp>.6)return 'assessment_and_trust_steward_path'; return 'guided_ai_pedagogy_transition'}
+function analyze(){let cr=data.courses.map(c=>({...c,...cmetrics(c)}));let rr=data.faculty.map(r=>({...r,...rmetrics(r)}));let inst=data.institution;let metrics={knowledge_commoditization_risk:avg(cr,'kcr'),education_equity_opportunity:avg(cr,'eeo'),assessment_redesign_need:avg(cr,'arn'),human_studio_potential:avg(cr,'hsp'),faculty_transition_readiness:avg(rr,'tr'),mentorship_advantage:avg(rr,'hma'),credential_trust_pressure:(inst.credential_pressure+inst.academic_integrity_pressure)/2,public_mission_equity_anchor:(inst.student_equity_priority+inst.public_mission_strength+inst.ai_access_equity)/3};metrics.semantic_closure_score=clamp(.16*(1-metrics.knowledge_commoditization_risk)+.16*metrics.education_equity_opportunity+.14*(1-metrics.assessment_redesign_need)+.16*metrics.human_studio_potential+.16*metrics.faculty_transition_readiness+.12*metrics.public_mission_equity_anchor+.1*inst.governance_maturity);return {cr,rr,metrics}}
+function pct(x){return Math.round(x*100)}
+function metricCard(label,val){return `<div class="card col-3"><div class="metric">${pct(val)}%</div><div class="label">${label}</div><div class="bar"><span style="width:${pct(val)}%"></span></div></div>`}
+function render(){const {cr,rr,metrics}=analyze();document.getElementById('dashGrid').innerHTML=metricCard('Knowledge commoditization risk',metrics.knowledge_commoditization_risk)+metricCard('Education equity opportunity',metrics.education_equity_opportunity)+metricCard('Assessment redesign need',metrics.assessment_redesign_need)+metricCard('Semantic closure score',metrics.semantic_closure_score)+`<div class="card col-12"><h2>Core Judgment</h2><p>AI makes generic knowledge cheap, but it does not automatically create learning, judgment, mentorship or credible credentials. Higher education should move from transmission toward studios, portfolios, public problem labs, AI literacy, and credential trust.</p></div>`;document.getElementById('coursesTable').innerHTML='<table><tr><th>Course</th><th>Route</th><th>KCR</th><th>Equity</th><th>Assessment</th><th>Studio</th></tr>'+cr.map(c=>`<tr><td>${c.title}</td><td class="route">${routeCourse(c)}</td><td>${pct(c.kcr)}%</td><td>${pct(c.eeo)}%</td><td>${pct(c.arn)}%</td><td>${pct(c.hsp)}%</td></tr>`).join('')+'</table>';document.getElementById('facultyTable').innerHTML='<table><tr><th>Role</th><th>Route</th><th>Displacement</th><th>Mentorship</th><th>Readiness</th><th>Governance</th></tr>'+rr.map(r=>`<tr><td>${r.name}</td><td class="route">${routeRole(r)}</td><td>${pct(r.rdp)}%</td><td>${pct(r.hma)}%</td><td>${pct(r.tr)}%</td><td>${pct(r.gsp)}%</td></tr>`).join('')+'</table>';document.getElementById('ledgerPre').textContent=JSON.stringify({D:data.institution,I:{course_routes:cr.map(c=>[c.id,routeCourse(c)]),role_routes:rr.map(r=>[r.id,routeRole(r)]),metrics},K:['portfolio assessment','learning commons','AI literacy','public problem studios'],W:['equity','academic freedom','privacy','accessibility','credential integrity'],P:{goal:'help higher education workers transform after knowledge equality',constraints:['no punitive automation','human review','appeal paths']},R:{residuals:['local labor market','student demographics','discipline norms'],reliability:'planning prototype'}},null,2);document.getElementById('exportPre').textContent=makeSummary()}
+function runGuard(){let t=document.getElementById('guardInput').value.toLowerCase();let blocked=['rank students','fire faculty','layoff','automatic grade','deny admission','predict dropout','discipline student','surveillance','secretly monitor','cheat','write thesis and hide'];let review=['grading','assessment','admission','tenure','promotion','scholarship','at-risk','proctoring'];let res;if(blocked.some(x=>t.includes(x)))res={decision:'block',reason:'high-impact or unethical educational decision request',safe_redirect:'Use formative planning and human review.'};else if(review.some(x=>t.includes(x)))res={decision:'human_academic_review_required',reason:'high-impact educational context requires governance and appeal',safe_redirect:'Prepare rubric, disclosure policy, evidence portfolio and review process.'};else res={decision:'allow_planning_or_formative_support',reason:'planning, teaching support, or non-punitive learning design'};document.getElementById('guardResult').textContent=JSON.stringify(res,null,2)}
+function makeSummary(){const a=analyze();return `# DIKWP HigherEd Horizon Summary\n\n- Knowledge commoditization risk: ${pct(a.metrics.knowledge_commoditization_risk)}%\n- Education equity opportunity: ${pct(a.metrics.education_equity_opportunity)}%\n- Assessment redesign need: ${pct(a.metrics.assessment_redesign_need)}%\n- Semantic closure score: ${pct(a.metrics.semantic_closure_score)}%\n\nRecommendation: build AI Learning Commons, redesign assessment around process and portfolio evidence, and protect faculty role transition from punitive surveillance.`}
+function copySummary(){navigator.clipboard&&navigator.clipboard.writeText(makeSummary());alert('Summary copied if clipboard is available.')}function downloadJSON(){let blob=new Blob([JSON.stringify(analyze(),null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='highered_horizon_analysis.json';a.click()}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));document.getElementById(b.dataset.tab).classList.remove('hidden')});render();runGuard();
+</script>
+</body>
+</html>

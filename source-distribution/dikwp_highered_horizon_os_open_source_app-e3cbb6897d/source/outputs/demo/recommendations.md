@@ -1,0 +1,5 @@
+- Prioritize assessment redesign: require process logs, oral defense, local evidence, artifact portfolios and AI disclosure rather than simple take-home essays.
+- Build an AI Learning Commons that gives equitable access to tools, trained mentors, assistive technology and bilingual support.
+- Create protected faculty development time; do not demand AI transformation without workload relief, training and peer cohorts.
+- Move from seat-time credentials to evidence-rich micro-portfolios, capstones, public artifacts and employer/community validated projects.
+- Create a DIKWP HigherEd Trust Board to review high-impact AI uses, data privacy, accessibility, appeals and academic integrity.

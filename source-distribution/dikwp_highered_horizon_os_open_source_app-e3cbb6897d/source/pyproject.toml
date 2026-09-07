@@ -1,0 +1,11 @@
+[project]
+name = "dikwp-highered-horizon"
+version = "0.1.0"
+description = "DIKWP higher education opportunity and hedge platform for knowledge and education equality after AI."
+requires-python = ">=3.10"
+
+[project.scripts]
+highered-horizon = "dikwp_highered_horizon.cli:main"
+
+[project.optional-dependencies]
+app = ["streamlit"]

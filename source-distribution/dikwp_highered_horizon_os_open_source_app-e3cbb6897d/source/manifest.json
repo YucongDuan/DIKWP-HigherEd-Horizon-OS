@@ -1,0 +1,8 @@
+{
+  "name": "DIKWP HigherEd Horizon OS",
+  "version": "0.1.0",
+  "description": "Higher education opportunity and hedge platform after AI-enabled knowledge and education equality.",
+  "entrypoints": ["index.html", "highered-horizon analyze"],
+  "offline_first": true,
+  "no_api_key_required": true
+}

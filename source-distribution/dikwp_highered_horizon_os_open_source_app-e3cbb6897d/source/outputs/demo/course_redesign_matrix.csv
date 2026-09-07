@@ -1,0 +1,5 @@
+course_id,title,domain,route,knowledge_commoditization_risk,education_equity_opportunity,assessment_redesign_need,human_studio_potential
+C101,Introduction to Public Policy,social science,redesign_assessment_first,0.7952,0.31060000000000004,0.8079999999999999,0.2234
+C202,Data and Society Studio,interdisciplinary,launch_equity_learning_commons,0.37539999999999996,0.6924,0.431,0.7030000000000001
+C303,Writing and Argumentation,general education,redesign_assessment_first,0.6828000000000001,0.47659999999999997,0.762,0.3772
+C404,Senior Capstone: Local AI and Public Service,capstone,launch_equity_learning_commons,0.25320000000000004,0.7599,0.31800000000000006,0.8002

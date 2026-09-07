@@ -1,0 +1,4 @@
+role_id,name,route,role_displacement_pressure,human_mentorship_advantage,transition_readiness,governance_stewardship_potential
+R1,Lecture-focused associate professor,protect_time_and_retrain_before_role_loss,0.663,0.504,0.4020000000000001,0.49119999999999997
+R2,Teaching innovation lecturer,assessment_and_trust_steward_path,0.34500000000000003,0.6723999999999999,0.5942,0.7216
+R3,Research-intensive professor,assessment_and_trust_steward_path,0.4740000000000001,0.6824,0.62,0.6212

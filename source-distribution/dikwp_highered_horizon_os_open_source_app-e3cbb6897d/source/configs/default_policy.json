@@ -1,0 +1,23 @@
+{
+  "system": "DIKWP HigherEd Horizon OS",
+  "version": "0.1.0",
+  "forbidden_uses": [
+    "automatic admissions",
+    "automatic grading",
+    "faculty layoffs",
+    "punitive ranking",
+    "student surveillance",
+    "scholarship denial",
+    "disciplinary decisions",
+    "credential fraud"
+  ],
+  "allowed_uses": [
+    "formative planning",
+    "faculty development",
+    "assessment redesign",
+    "learning commons planning",
+    "portfolio pedagogy",
+    "equity support",
+    "academic governance preparation"
+  ]
+}

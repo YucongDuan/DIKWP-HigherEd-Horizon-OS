@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "finding_count": 0,
+  "findings": [],
+  "policy": "No network imports, subprocess, dynamic execution, credential capture, punitive educational automation, or hidden telemetry in offline core."
+}

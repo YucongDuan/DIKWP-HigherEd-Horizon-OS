@@ -1,0 +1,460 @@
+{
+  "schema": "safe-source-preparation/v1",
+  "status": "STRUCTURALLY_PREPARED_UNTESTED",
+  "prepared_at_utc": "2026-09-07T05:18:43.236162+00:00",
+  "source": {
+    "archive_path": "dikwp_highered_horizon_os_open_source_app.zip",
+    "archive_bytes": 39981,
+    "sha256": "430151ebf224953577e1cdb754649dccfc8b78ca803c299ab188beed4cab2436",
+    "source_url": "https://raw.githubusercontent.com/YucongDuan/DIKWP-HigherEd-Horizon-OS/e61f12794a42943bd53152b15fa828b2dd6f43c1/dikwp_highered_horizon_os_open_source_app.zip",
+    "original_unchanged": true
+  },
+  "destination": "source-distribution/dikwp_highered_horizon_os_open_source_app-e3cbb6897d",
+  "unwrapped_directory": "dikwp_highered_horizon_os",
+  "project_marker_directories": [
+    "."
+  ],
+  "limits": {
+    "max_entries": 20000,
+    "max_file_bytes": 103809024,
+    "max_total_bytes": 536870912,
+    "max_archive_bytes": 104857600,
+    "max_ratio": 200.0,
+    "max_path_depth": 64,
+    "max_path_bytes": 1024
+  },
+  "workflows": {
+    "included_in_source": false,
+    "authority": "",
+    "executed": false,
+    "default": "quarantine"
+  },
+  "warnings": [],
+  "files": [
+    {
+      "archive_path": "dikwp_highered_horizon_os/pyproject.toml",
+      "output_path": "source/pyproject.toml",
+      "kind": "file",
+      "bytes": 329,
+      "sha256": "1ba8d1d1606ce0c85ca3e9aeae94834a3be77a274f86165d578ff7412fb4f6aa",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/Dockerfile",
+      "output_path": "source/Dockerfile",
+      "kind": "file",
+      "bytes": 174,
+      "sha256": "e841d11896c5c4e491862ccbaa7aef3e93fc7ccd655fc809a56b1c519f135d0a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/README.md",
+      "output_path": "source/README.md",
+      "kind": "file",
+      "bytes": 1047,
+      "sha256": "cc3375221f897a62ee7ff40a22010ef41b052c23b983b33a8111f6208dea22d7",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/LICENSE",
+      "output_path": "source/LICENSE",
+      "kind": "file",
+      "bytes": 121,
+      "sha256": "66d998ef99799a6b09177c86891e050962b2a2e0af4489c182e287c828aaf1ff",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/NOTICE",
+      "output_path": "source/NOTICE",
+      "kind": "file",
+      "bytes": 132,
+      "sha256": "4b4701f7b5ad033ef88b3a658cce5891266eec838e8fe002578090f7edaaf955",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/CITATION.cff",
+      "output_path": "source/CITATION.cff",
+      "kind": "file",
+      "bytes": 260,
+      "sha256": "52c26d588017970378a562b0b43cfaaadc98be3796a686ba6e1f9bcc9e14f9e8",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/manifest.json",
+      "output_path": "source/manifest.json",
+      "kind": "file",
+      "bytes": 300,
+      "sha256": "2698e7488fefbf1ee335606f6d235025e96424ee4d5bdf77d4d3569a6ebf6b6c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/index.html",
+      "output_path": "source/index.html",
+      "kind": "file",
+      "bytes": 13753,
+      "sha256": "c6799009d8a69f23d330291ea54f31f059d02183c17ad68e57cbd917b3bfca0b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/examples/sample_highered_equity_case.json",
+      "output_path": "source/examples/sample_highered_equity_case.json",
+      "kind": "file",
+      "bytes": 4891,
+      "sha256": "b9f9c03366e612194a01e3e96f52093d31a6428320038f0ed26c2e6ce0de90c7",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/configs/default_policy.json",
+      "output_path": "source/configs/default_policy.json",
+      "kind": "file",
+      "bytes": 524,
+      "sha256": "5ca746f10fc6566f3c255d4f878536f468ddcd785660574e4c923465b2eb6914",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/schemas/highered_horizon_schema_v0_1.json",
+      "output_path": "source/schemas/highered_horizon_schema_v0_1.json",
+      "kind": "file",
+      "bytes": 625,
+      "sha256": "3dd0757cc122ac2fc5f4da49bac10f0d5d1046a5557c902efedaed0c6150e4d4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/product_brief_zh.md",
+      "output_path": "source/docs/product_brief_zh.md",
+      "kind": "file",
+      "bytes": 669,
+      "sha256": "cd9ced8a1dd777cc0a3b5ce273d7c7756d7bd13cb22d233ec568eda50a023fe2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/architecture.md",
+      "output_path": "source/docs/architecture.md",
+      "kind": "file",
+      "bytes": 600,
+      "sha256": "0ac359cae5330e2e83a241bd265e8e153d105cdbd684dbee2093eb791b1ac584",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/highered_ai_transition_playbook.md",
+      "output_path": "source/docs/highered_ai_transition_playbook.md",
+      "kind": "file",
+      "bytes": 700,
+      "sha256": "b8aed2c097de1037c446117e14d795201da041eb3725b7f29eedf93e7ecabd8c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/role_transition_playbook.md",
+      "output_path": "source/docs/role_transition_playbook.md",
+      "kind": "file",
+      "bytes": 728,
+      "sha256": "012b85b17bda9b9054a103194d6f4c8a6719e024d21ae406709bca21a2dbcbb3",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/assessment_redesign_guide.md",
+      "output_path": "source/docs/assessment_redesign_guide.md",
+      "kind": "file",
+      "bytes": 451,
+      "sha256": "908243ba58c251a7900bf96492d536344264e6beae431ec1d14316e306db98d2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/learning_commons_plan.md",
+      "output_path": "source/docs/learning_commons_plan.md",
+      "kind": "file",
+      "bytes": 370,
+      "sha256": "354a902b470e33d2776d370525e4048d14ad092fcefc183083bebe1531402b7f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/governance_boundary.md",
+      "output_path": "source/docs/governance_boundary.md",
+      "kind": "file",
+      "bytes": 418,
+      "sha256": "e95f678368e20939179e02ab169aaa566e304c6195546935206364ca7f4443cf",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/github_release_draft.md",
+      "output_path": "source/docs/github_release_draft.md",
+      "kind": "file",
+      "bytes": 407,
+      "sha256": "dcbd3edd1f2ec2071f45ba8af3ce042cf38daec0fcf6793274d648dee28b6990",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/benefit_path_for_yucong_duan.md",
+      "output_path": "source/docs/benefit_path_for_yucong_duan.md",
+      "kind": "file",
+      "bytes": 431,
+      "sha256": "5d1d8865e89f4ed85468cc6765f32150bed8f850f950f17e1119e1731da3fd2f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/source_synthesis.md",
+      "output_path": "source/docs/source_synthesis.md",
+      "kind": "file",
+      "bytes": 419,
+      "sha256": "2816d95153fe6fd782d7ef70a417ccc71c3f3beeacb8b5ecb5bcfe2da3609583",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/user_manual.md",
+      "output_path": "source/docs/user_manual.md",
+      "kind": "file",
+      "bytes": 500,
+      "sha256": "b2cee9685e85a755e17a1cc24481c02059026a82aa6bcca9b346e5f9649e40d6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/docs/roadmap.md",
+      "output_path": "source/docs/roadmap.md",
+      "kind": "file",
+      "bytes": 357,
+      "sha256": "55bb9925de763249b20f1d679c9925020e3bdb7d8f9999b1b0cfd30dae79069e",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/tests/test_core.py",
+      "output_path": "source/tests/test_core.py",
+      "kind": "file",
+      "bytes": 860,
+      "sha256": "01cb2fa72cc10eb0011082e0a7d3ed5446f97900d033eee1df13e105d8c350c4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/qa/pytest_report.txt",
+      "output_path": "source/qa/pytest_report.txt",
+      "kind": "file",
+      "bytes": 98,
+      "sha256": "f21802e5e24571b06b077e416af1539fdce6ad55b407e03af6af45b03968cb3b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/qa/demo_stdout.json",
+      "output_path": "source/qa/demo_stdout.json",
+      "kind": "file",
+      "bytes": 467,
+      "sha256": "6379e42b1d7f6e1548c8828759df4d5a6ea31d056e2fd4b0a3f3dd1f0007c1ea",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/qa/static_audit_stdout.json",
+      "output_path": "source/qa/static_audit_stdout.json",
+      "kind": "file",
+      "bytes": 215,
+      "sha256": "ee3c59b24050c78f366b71d75222b2d439b7b3dfec411c4382894e4f03358502",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/qa/qa_report.json",
+      "output_path": "source/qa/qa_report.json",
+      "kind": "file",
+      "bytes": 466,
+      "sha256": "91f7456f8de1f4ab6f325b2382f9661f053725add89f5fe6e7ff5fa669f4ee92",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/qa/zip_integrity_report.json",
+      "output_path": "source/qa/zip_integrity_report.json",
+      "kind": "file",
+      "bytes": 84,
+      "sha256": "638a6125327e433127b05d92247a6d64424e3dd09d40bd57147bd7708d9f2b43",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/highered_horizon_report.json",
+      "output_path": "source/outputs/demo/highered_horizon_report.json",
+      "kind": "file",
+      "bytes": 15973,
+      "sha256": "a758c525435862e82aca3eeab9f2fe95cdf3185a83332950a790b4d9b95e152f",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/dikwp_highered_ledger.json",
+      "output_path": "source/outputs/demo/dikwp_highered_ledger.json",
+      "kind": "file",
+      "bytes": 4237,
+      "sha256": "e1489d485b6393b40398a95db4e81fddfeaa58d4296cbf05239a7f789afae3ca",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/role_transition_matrix.csv",
+      "output_path": "source/outputs/demo/role_transition_matrix.csv",
+      "kind": "file",
+      "bytes": 486,
+      "sha256": "a9122f99e26da2d0ea92203f8147dcf61dee514c3b4fc119ecf18c4d971a2c95",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/course_redesign_matrix.csv",
+      "output_path": "source/outputs/demo/course_redesign_matrix.csv",
+      "kind": "file",
+      "bytes": 672,
+      "sha256": "1051fc5e45aea48c5941f41b8efae4833b29d7ddaf72d319aeab0715d1c4883d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/action_tickets.csv",
+      "output_path": "source/outputs/demo/action_tickets.csv",
+      "kind": "file",
+      "bytes": 1869,
+      "sha256": "ea614ec80c64378e8cc3c498f37cf47035bd4a76c36ac2c132992c1957740ab6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/assessment_redesign_plan.md",
+      "output_path": "source/outputs/demo/assessment_redesign_plan.md",
+      "kind": "file",
+      "bytes": 712,
+      "sha256": "04a135ee7888e023fcf52fb803e33d23ec445124348b9d2305dd8fec77b9e720",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/learning_commons_plan.md",
+      "output_path": "source/outputs/demo/learning_commons_plan.md",
+      "kind": "file",
+      "bytes": 558,
+      "sha256": "af2853b3ef0b1fc6221c67dc18ed3a368f7f6cd91031e0dcbc860fdfe8c8da99",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/faculty_transition_playbook.md",
+      "output_path": "source/outputs/demo/faculty_transition_playbook.md",
+      "kind": "file",
+      "bytes": 571,
+      "sha256": "c93e1fc733972138d030552540aa776684551fc3e7da514f2325db293f7a27f6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/student_equity_support_plan.md",
+      "output_path": "source/outputs/demo/student_equity_support_plan.md",
+      "kind": "file",
+      "bytes": 486,
+      "sha256": "f87ed1cceb6c92a4bf5d42c4475f00e59ca311234b87937f8cd797dccffdd7d6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/governance_boundary.md",
+      "output_path": "source/outputs/demo/governance_boundary.md",
+      "kind": "file",
+      "bytes": 658,
+      "sha256": "2b6990d4ec07848eb8b6c88bcf70de0c3092e707ae412b0adbc469f141901a45",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/recommendations.md",
+      "output_path": "source/outputs/demo/recommendations.md",
+      "kind": "file",
+      "bytes": 689,
+      "sha256": "6f69cb3d5519b51c155f78fa357e8cfe2e34a22f7b5fea4e599b3b9378fab757",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/outputs/demo/static_boundary_audit_report.json",
+      "output_path": "source/outputs/demo/static_boundary_audit_report.json",
+      "kind": "file",
+      "bytes": 214,
+      "sha256": "36e5a4140f869f0fdab0a2a8a8b2dd4e36c4d296263d12402dfe22bc7cb41729",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/src/dikwp_highered_horizon/models.py",
+      "output_path": "source/src/dikwp_highered_horizon/models.py",
+      "kind": "file",
+      "bytes": 2472,
+      "sha256": "a85ff31b3a27d715cf1ff708ef8dcaf8a72afe4d363df38b6595bce350cdfb2c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/src/dikwp_highered_horizon/analyzer.py",
+      "output_path": "source/src/dikwp_highered_horizon/analyzer.py",
+      "kind": "file",
+      "bytes": 15307,
+      "sha256": "200f7a8e4bc8d572365743f1bc13628af9da411008d362e70b20ee50553f49df",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/src/dikwp_highered_horizon/cli.py",
+      "output_path": "source/src/dikwp_highered_horizon/cli.py",
+      "kind": "file",
+      "bytes": 5663,
+      "sha256": "6a7eeaebed6b43189b2f2d95e2547af3fa69bddd8c2fa673850542a45acba316",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/src/dikwp_highered_horizon/static_audit.py",
+      "output_path": "source/src/dikwp_highered_horizon/static_audit.py",
+      "kind": "file",
+      "bytes": 861,
+      "sha256": "ac43e4e9b83ee6225a0496ea65dea5f70a78fcf8d10e56e108ccc76f35fda94a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/src/dikwp_highered_horizon/app.py",
+      "output_path": "source/src/dikwp_highered_horizon/app.py",
+      "kind": "file",
+      "bytes": 556,
+      "sha256": "cb0f4c4f04305ae081de055ffda41aec0709b1ad8ee3c7ab178358adc823598d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "dikwp_highered_horizon_os/src/dikwp_highered_horizon/__init__.py",
+      "output_path": "source/src/dikwp_highered_horizon/__init__.py",
+      "kind": "file",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_mode": "0o100644",
+      "quarantined": false
+    }
+  ],
+  "evidence_boundary": "Safety of ZIP paths/budgets only. No code, install, build, tests, network, git operation, license reassignment, or certification was performed.",
+  "nested_archive_policy": "Each ZIP recursively inspected to bounded depth; all versions preserved; see root SOURCE_PROVENANCE.json."
+}

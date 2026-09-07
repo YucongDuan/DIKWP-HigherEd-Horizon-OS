@@ -1,0 +1,15 @@
+{
+  "case_id": "highered-horizon-demo-001",
+  "metrics": {
+    "knowledge_commoditization_risk": 0.527,
+    "education_equity_opportunity": 0.56,
+    "assessment_redesign_need": 0.58,
+    "human_studio_potential": 0.526,
+    "faculty_transition_readiness": 0.539,
+    "mentorship_advantage": 0.62,
+    "institution_governance_maturity": 0.42,
+    "credential_trust_pressure": 0.75,
+    "public_mission_equity_anchor": 0.687,
+    "semantic_closure_score": 0.519
+  }
+}

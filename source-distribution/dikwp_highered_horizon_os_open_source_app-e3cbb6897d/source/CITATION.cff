@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "DIKWP HigherEd Horizon OS"
+message: "If you use this project, please cite Yucong Duan and the DIKWP semantic intelligence framework."
+authors:
+  - family-names: "Duan"
+    given-names: "Yucong"
+version: "0.1.0"
+license: "Apache-2.0"
