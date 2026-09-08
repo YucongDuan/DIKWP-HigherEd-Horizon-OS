@@ -1,5 +1,7 @@
 # DIKWP HigherEd Horizon OS
 
+Created by Yucong Duan (段玉聪).
+
 A GitHub-ready, offline-first platform for higher education workers facing the AI-era shift from knowledge scarcity to knowledge equality and education equality.
 
 ## Purpose
@@ -25,7 +27,7 @@ This system is for formative planning and governance. It must not be used for au
 <!-- DIKWP-SOURCE-VISIBILITY-START -->
 ## Browse source / 浏览源码
 
-[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: **NOT_RUN**.
+[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: NOT_RUN.
 
 原始压缩包 保留；新增可浏览源码、哈希与来源记录。运行与测试尚未执行，详情见源码入口。
 <!-- DIKWP-SOURCE-VISIBILITY-END -->
@@ -40,3 +42,7 @@ Research navigation, not verified software dependencies. / 研究导航，不代
 - [-DIKWP-NietzscheOverhuman-AC-OS](https://github.com/YucongDuan/-DIKWP-NietzscheOverhuman-AC-OS)
 - [DIKWP-HumanInnovation-Studio-OS](https://github.com/YucongDuan/DIKWP-HumanInnovation-Studio-OS)
 - [DIKWP-HumanBecoming-Evolution-OS](https://github.com/YucongDuan/DIKWP-HumanBecoming-Evolution-OS)
+
+## Current interface presentation
+
+[Open the interface source](source-distribution/dikwp_highered_horizon_os_open_source_app-e3cbb6897d/source/index.html) from the current repository download. See [interface and authorship notes](INTERFACE_NOTES.md) for English coverage, report generation and validation scope.

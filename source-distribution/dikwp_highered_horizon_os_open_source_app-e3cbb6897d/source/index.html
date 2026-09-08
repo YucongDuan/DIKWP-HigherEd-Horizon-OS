@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -18,11 +18,13 @@ textarea{width:100%;height:120px;background:#0b1220;color:var(--text);border:1px
 pre{background:#0b1220;border:1px solid var(--line);border-radius:12px;padding:12px;overflow:auto;color:#d1d5db;white-space:pre-wrap}
 @media(max-width:900px){.col-3,.col-4,.col-6,.col-8{grid-column:span 12}header,main{padding-left:18px;padding-right:18px}}
 </style>
+<meta name="author" content="Yucong Duan (段玉聪)">
 </head>
 <body>
 <header>
 <h1>DIKWP HigherEd Horizon OS</h1>
-<div class="sub">面向 AI 时代知识平权与教育平权之后，高等教育工作者的机会识别、课程重构、评价改革、教师转型与教育公地建设工作台。离线运行，不需要 API Key。</div>
+<p data-project-creator="true" style="font-size:.9rem;line-height:1.5;opacity:.85;margin:.5rem 0 1rem">Created by Yucong Duan (段玉聪).</p>
+<div class="sub">A workbench for higher education opportunities, course redesign, assessment reform, faculty development and educational commons in an AI-supported learning environment. Runs offline without an API key.</div>
 <nav>
 <button data-tab="dashboard" class="active">Dashboard</button>
 <button data-tab="courses">Courses</button>
@@ -38,8 +40,8 @@ pre{background:#0b1220;border:1px solid var(--line);border-radius:12px;padding:1
 <section id="courses" class="tab hidden"><div class="grid"><div class="card col-12"><h2>Course Redesign Matrix</h2><div id="coursesTable"></div></div></div></section>
 <section id="faculty" class="tab hidden"><div class="grid"><div class="card col-12"><h2>Faculty Role Transition Matrix</h2><div id="facultyTable"></div></div></div></section>
 <section id="ledger" class="tab hidden"><div class="grid"><div class="card col-12"><h2>DIKWP Higher Education Ledger</h2><pre id="ledgerPre"></pre></div></div></section>
-<section id="commons" class="tab hidden"><div class="grid"><div class="card col-6"><h2>AI Learning Commons Plan</h2><p class="small">知识平权不是简单给每个学生一个 AI 账号。真正的教育平权需要设备、连接、导师、无障碍、本地语言、过程性评价和作品集证明。</p><ul><li>AI literacy bootcamp</li><li>Evidence and citation clinic</li><li>Portfolio studio hours</li><li>Accessibility and multilingual support</li><li>Academic integrity dialogue</li><li>Career translation studio</li></ul></div><div class="card col-6"><h2>12-Week Pilot</h2><ol><li>Week 1-2: baseline mapping and policy boundary.</li><li>Week 3-4: assessment redesign sprint.</li><li>Week 5-6: faculty peer cohort.</li><li>Week 7-8: learning commons pilot.</li><li>Week 9-10: portfolio artifact review.</li><li>Week 11-12: governance review and scaling decision.</li></ol></div></div></section>
-<section id="guard" class="tab hidden"><div class="grid"><div class="card col-6"><h2>AI Use Guard</h2><p class="small">输入一个教育场景请求，检查是否可作为形成性支持，还是需要人工学术复核，或必须阻断。</p><textarea id="guardInput">Use AI to redesign assessment with process logs and oral defense.</textarea><br/><br/><button onclick="runGuard()">Check Request</button></div><div class="card col-6"><h2>Guard Result</h2><pre id="guardResult"></pre></div></div></section>
+<section id="commons" class="tab hidden"><div class="grid"><div class="card col-6"><h2>AI Learning Commons Plan</h2><p class="small">Educational equity requires more than an AI account for each student. It also needs devices, connectivity, mentoring, accessibility, local languages, formative assessment and portfolio evidence.</p><ul><li>AI literacy bootcamp</li><li>Evidence and citation clinic</li><li>Portfolio studio hours</li><li>Accessibility and multilingual support</li><li>Academic integrity dialogue</li><li>Career translation studio</li></ul></div><div class="card col-6"><h2>12-Week Pilot</h2><ol><li>Week 1-2: baseline mapping and policy boundary.</li><li>Week 3-4: assessment redesign sprint.</li><li>Week 5-6: faculty peer cohort.</li><li>Week 7-8: learning commons pilot.</li><li>Week 9-10: portfolio artifact review.</li><li>Week 11-12: governance review and scaling decision.</li></ol></div></div></section>
+<section id="guard" class="tab hidden"><div class="grid"><div class="card col-6"><h2>AI Use Guard</h2><p class="small">Enter an educational scenario to check whether it supports formative learning, requires human academic review or must be blocked.</p><textarea id="guardInput">Use AI to redesign assessment with process logs and oral defense.</textarea><br/><br/><button onclick="runGuard()">Check Request</button></div><div class="card col-6"><h2>Guard Result</h2><pre id="guardResult"></pre></div></div></section>
 <section id="export" class="tab hidden"><div class="grid"><div class="card col-6"><h2>Export Summary</h2><button onclick="downloadJSON()">Download JSON</button> <button onclick="copySummary()">Copy Markdown Summary</button><pre id="exportPre"></pre></div><div class="card col-6"><h2>Action Boundary</h2><ul><li>No automatic admissions, grading, hiring, firing, promotion or salary decisions.</li><li>No punitive student or faculty ranking.</li><li>No hidden surveillance.</li><li>Use for formative planning and human review.</li></ul></div></div></section>
 </main>
 <script>
@@ -72,6 +74,123 @@ function runGuard(){let t=document.getElementById('guardInput').value.toLowerCas
 function makeSummary(){const a=analyze();return `# DIKWP HigherEd Horizon Summary\n\n- Knowledge commoditization risk: ${pct(a.metrics.knowledge_commoditization_risk)}%\n- Education equity opportunity: ${pct(a.metrics.education_equity_opportunity)}%\n- Assessment redesign need: ${pct(a.metrics.assessment_redesign_need)}%\n- Semantic closure score: ${pct(a.metrics.semantic_closure_score)}%\n\nRecommendation: build AI Learning Commons, redesign assessment around process and portfolio evidence, and protect faculty role transition from punitive surveillance.`}
 function copySummary(){navigator.clipboard&&navigator.clipboard.writeText(makeSummary());alert('Summary copied if clipboard is available.')}function downloadJSON(){let blob=new Blob([JSON.stringify(analyze(),null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='highered_horizon_analysis.json';a.click()}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));document.getElementById(b.dataset.tab).classList.remove('hidden')});render();runGuard();
+</script>
+
+<script id="yd-interface-config" type="application/json">{"messages":{"教育":"Education","面向 AI 时代知识平权与教育平权之后，高等教育工作者的机会识别、课程重构、评价改革、教师转型与教育公地建设工作台。离线运行，不需要 API Key。":"A workbench for higher education opportunities, course redesign, assessment reform, faculty development and educational commons in an AI-supported learning environment. Runs offline without an API key.","知识平权不是简单给每个学生一个 AI 账号。真正的教育平权需要设备、连接、导师、无障碍、本地语言、过程性评价和作品集证明。":"Educational equity requires more than an AI account for each student. It also needs devices, connectivity, mentoring, accessibility, local languages, formative assessment and portfolio evidence.","输入一个教育场景请求，检查是否可作为形成性支持，还是需要人工学术复核，或必须阻断。":"Enter an educational scenario to check whether it supports formative learning, requires human academic review or must be blocked."}}</script>
+<script>
+/* Interface localization. Creator: Yucong Duan (段玉聪). */
+(() => {
+  'use strict';
+  const configuration = document.getElementById('yd-interface-config');
+  if (!configuration) return;
+  const config = JSON.parse(configuration.textContent);
+  const dictionary = new Map(Object.entries(config.messages || {}).map(([a, b]) => [a.trim().replace(/\s+/g, ' '), b]));
+  const numeric = /\d[\d,]*(?:\.\d+)?/g;
+  const templates = [];
+  const escapePattern = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  for (const [source, target] of dictionary) {
+    const a = source.match(numeric) || [], b = target.match(numeric) || [];
+    if (!a.length || a.length > 12 || a.length !== b.length || !a.every((v, i) => v.replace(/,/g, '') === b[i].replace(/,/g, ''))) continue;
+    const parts = source.split(numeric);
+    templates.push({pattern: new RegExp('^' + parts.map(escapePattern).join('(\\d[\\d,]*(?:\\.\\d+)?)') + '$'), parts: target.split(numeric)});
+  }
+  const textState = new WeakMap();
+  const attributeState = new WeakMap();
+  const attributes = ['title', 'placeholder', 'aria-label', 'alt', 'label'];
+  const excluded = 'script,style,pre,code,textarea,[contenteditable],[data-source-language],[data-project-creator]';
+  let language = 'en';
+  const originalTitle = document.title;
+
+  function translate(value) {
+    const key = value.trim().replace(/\s+/g, ' ');
+    let translated = dictionary.get(key);
+    if (translated === undefined && /[\u3400-\u9fff]/.test(key)) {
+      for (const template of templates) {
+        const match = key.match(template.pattern);
+        if (!match) continue;
+        translated = template.parts.map((part, i) => part + (match[i + 1] || '')).join('');
+        break;
+      }
+    }
+    if (translated === undefined) return value;
+    const leading = value.match(/^\s*/)[0];
+    const trailing = value.match(/\s*$/)[0];
+    return leading + translated + trailing;
+  }
+
+  function updateText(node) {
+    const parent = node.parentElement;
+    if (!parent || parent.closest(excluded)) return;
+    let saved = textState.get(node);
+    const current = node.nodeValue;
+    if (!saved || current !== saved.rendered) saved = { original: current, rendered: current };
+    const next = language === 'en' ? translate(saved.original) : saved.original;
+    if (next !== current) {
+      // Translating an option label must not change the value used by the application.
+      if (parent.tagName === 'OPTION' && !parent.hasAttribute('value')) parent.setAttribute('value', parent.textContent);
+      node.nodeValue = next;
+    }
+    saved.rendered = next;
+    textState.set(node, saved);
+  }
+
+  function updateAttributes(element) {
+    if (!element || element.closest(excluded)) return;
+    let saved = attributeState.get(element);
+    if (!saved) { saved = new Map(); attributeState.set(element, saved); }
+    for (const name of attributes) {
+      if (!element.hasAttribute(name)) continue;
+      // The label attribute is an interface label on these elements only.
+      if (name === 'label' && !['OPTION', 'OPTGROUP', 'TRACK'].includes(element.tagName)) continue;
+      const current = element.getAttribute(name);
+      let prior = saved.get(name);
+      if (!prior || current !== prior.rendered) prior = { original: current, rendered: current };
+      const next = language === 'en' ? translate(prior.original) : prior.original;
+      if (next !== current) element.setAttribute(name, next);
+      prior.rendered = next; saved.set(name, prior);
+    }
+  }
+
+  function visit(root) {
+    if (root.nodeType === Node.TEXT_NODE) { updateText(root); return; }
+    if (root.nodeType !== Node.ELEMENT_NODE || root.closest(excluded)) return;
+    updateAttributes(root);
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) updateText(walker.currentNode);
+    for (const element of root.querySelectorAll('[title],[placeholder],[aria-label],[alt],[label]')) updateAttributes(element);
+  }
+
+  function setLanguage(next) {
+    language = next === 'zh' ? 'zh' : 'en';
+    document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
+    document.title = language === 'en' ? translate(originalTitle) : originalTitle;
+    visit(document.body);
+  }
+
+  function start() {
+    const select = config.nativeSelect ? document.querySelector(config.nativeSelect) : null;
+    const button = config.nativeButton ? document.querySelector(config.nativeButton) : null;
+    if (select) language = select.value === 'zh' ? 'zh' : 'en';
+    else if (config.storageKey) {
+      try { language = localStorage.getItem(config.storageKey) === 'zh' ? 'zh' : 'en'; } catch (_) { language = 'en'; }
+    }
+    setLanguage(language);
+    if (select) select.addEventListener('change', () => setLanguage(select.value));
+    if (button) button.addEventListener('click', () => setLanguage(language === 'en' ? 'zh' : 'en'));
+    const observer = new MutationObserver(records => {
+      for (const record of records) {
+        if (record.type === 'characterData') updateText(record.target);
+        else if (record.type === 'attributes') updateAttributes(record.target);
+        else for (const node of record.addedNodes) visit(node);
+      }
+    });
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: attributes });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+})();
+
 </script>
 </body>
 </html>
